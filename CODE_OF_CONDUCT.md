@@ -34,7 +34,7 @@ This Code of Conduct applies in every Adytalis space: every Adytalis repository 
 
 ## Reporting
 
-If you experience or witness unacceptable behaviour, report it to **conduct@adexix.com** (until Adytalis has its own address). Reports go only to the Adytalis maintainers. If a report concerns one of the maintainers, say so in the email and it will be handled by Adytalis without that person's involvement.
+If you experience or witness unacceptable behaviour, report it to **conduct@adexix.com** (until Adytalis Ltd has its own address). Reports go only to the Adytalis Ltd maintainers. If a report concerns one of the maintainers, say so in the email and it will be handled by Adytalis Ltd without that person's involvement.
 
 Please include what happened, where and when, who was involved, and any links or screenshots. You can report anonymously, although that may limit what we can do.
 
@@ -42,7 +42,7 @@ Every report will be reviewed and investigated promptly and fairly. We will ackn
 
 ## Enforcement
 
-The Adytalis maintainers are responsible for clarifying and enforcing this Code of Conduct. They may remove, edit or reject comments, commits, code, issues and other contributions that do not follow it, and they will explain their decision when appropriate.
+The Adytalis Ltd maintainers are responsible for clarifying and enforcing this Code of Conduct. They may remove, edit or reject comments, commits, code, issues and other contributions that do not follow it, and they will explain their decision when appropriate.
 
 When deciding on a response, the maintainers will consider the impact on the people affected and whether the behaviour is part of a pattern:
 

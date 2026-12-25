@@ -1,6 +1,6 @@
 # Adytalis/.github
 
-This repository holds the Adytalis organisation's public profile.
+This repository holds the public GitHub profile of Adytalis Ltd.
 
 | File | What it does |
 | --- | --- |

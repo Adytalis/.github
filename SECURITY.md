@@ -1,6 +1,6 @@
 # Security Policy
 
-Adytalis builds software that people trust with their work and their accounts. We welcome reports from anyone who finds a weakness in an Adytalis app or service.
+Adytalis Ltd builds software that people trust with their work and their accounts. We welcome reports from anyone who finds a weakness in an Adytalis app or service.
 
 ## Reporting a vulnerability
 
@@ -23,4 +23,4 @@ We aim for coordinated disclosure within 90 days, agreed with you, and credit re
 
 ## Safe harbour
 
-Adytalis will not pursue legal action against anyone who researches and reports a vulnerability in good faith: testing only their own accounts and installations, accessing no more data than needed to show the problem, not disrupting services, and giving us reasonable time to fix it before telling anyone else.
+Adytalis Ltd will not pursue legal action against anyone who researches and reports a vulnerability in good faith: testing only their own accounts and installations, accessing no more data than needed to show the problem, not disrupting services, and giving us reasonable time to fix it before telling anyone else.

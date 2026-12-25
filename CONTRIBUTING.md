@@ -1,4 +1,4 @@
-# Contributing to Adytalis projects
+# Contributing to Adytalis Ltd projects
 
 Each Adytalis repository can have its own `CONTRIBUTING.md` with its setup and checks; when it does, that one applies. These are the defaults.
 
